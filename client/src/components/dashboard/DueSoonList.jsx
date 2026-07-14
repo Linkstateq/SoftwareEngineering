@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'; import EmptyState from '../common/EmptyState';
+export default function DueSoonList({ tasks = [] }) { return <section className="panel"><div className="panel-heading"><h2>Due soon</h2><Link to="/tasks">View all</Link></div>{tasks.length ? <ul className="clean-list">{tasks.map((task) => <li key={task._id}><Link to={`/tasks/${task._id}`}>{task.title}</Link><time>{new Date(task.dueDate).toLocaleDateString()}</time></li>)}</ul> : <EmptyState title="Clear horizon" message="No incomplete tasks are due in the next seven days."/>}</section>; }

@@ -1,0 +1,3 @@
+import { NavLink } from 'react-router-dom';
+const links = [['/dashboard', 'Overview', '◫'], ['/projects', 'Projects', '◇'], ['/tasks', 'Tasks', '✓']];
+export default function Sidebar() { return <aside className="sidebar"><div className="sidebar-brand"><span className="logo">D</span><span><strong>DevContext</strong><small>Resume work, faster.</small></span></div><nav aria-label="Primary navigation">{links.map(([to, label, icon]) => <NavLink key={to} to={to}><span>{icon}</span>{label}</NavLink>)}</nav><div className="sidebar-note"><strong>Context tip</strong><p>Save your next action before switching tasks.</p></div></aside>; }
