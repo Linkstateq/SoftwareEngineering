@@ -8,7 +8,7 @@
 
 **University:** IU International University of Applied Sciences
 
-**Student:** SK Sahil
+**Student:** Taher
 
 **Project Type:** MERN-Stack Academic Prototype
 
@@ -167,4 +167,4 @@ analysis, system modelling, architectural design, object design and evaluation.
 
 ## 19. Author
 
-SK Sahil — IU International University of Applied Sciences.
+Taher — IU International University of Applied Sciences.
